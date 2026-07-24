@@ -1,15 +1,26 @@
-# Hey, I'm Zyntax 👋
+# What is up, I am Zyntax 👋
 
-I'm 16 years old and I make Discord bots. I know JS and Python, and I've been coding for about 4 years. I usually use Quick.db for my databases.
+I am 16 years old and I code in JS and Python. I started learning how to code 4 years ago.
+I mostly make custom Discord bots and websites like Zyntax Bots and Zyntax Stock.
+When I am not coding, I play KAT on Roblox and manage my own Roblox Discord server.
+I code on Windows 10 and I really like black and neon blue colors for my UI.
 
-### Tools
+### Tools I use
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,python,nodejs,discordjs&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=js,python,nodejs,discordjs,windows&theme=dark" />
   </a>
 </p>
 
-### Contact
+### Database
+![Quick.db](https://img.shields.io/badge/Quick.db-000000?style=for-the-badge&logoColor=00a2ff&color=blue)
+
+---
+
+### 🚀 Looking for projects!
+I am open for new projects right now.
+If you need a custom Discord bot for your server or some help with your code, send me a message.
+
 - Discord: zyntax_2
 - Website: [zyantx.site.je](https://zyantx.site.je)
 - 
