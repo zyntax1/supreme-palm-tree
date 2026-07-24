@@ -1,15 +1,15 @@
-# Hey there, I am Zyntax 👋
+# Hey, I'm Zyntax 👋
 
-I am 16 years old and I am a developer. I know how to code in JavaScript and Python. I have been coding for 4 years now. I mostly make Discord bots and websites.
+I'm 16 years old and I make Discord bots. I know JS and Python, and I've been coding for about 4 years. I usually use Quick.db for my databases.
 
-### Tools I use
+### Tools
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,python,html,css,discordjs,nodejs,git&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=js,python,nodejs,discordjs&theme=dark" />
   </a>
 </p>
 
-### Talk to me
-- Discord: [put your discord here]
-- Mail: [put your mail here]
+### Contact
+- Discord: zyntax_2
+- Website: [zyantx.site.je](https://zyantx.site.je)
 - 
