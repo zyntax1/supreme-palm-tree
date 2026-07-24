@@ -12,8 +12,9 @@ I code on Windows 10 and I really like black and neon blue colors for my UI.
   </a>
 </p>
 
-### Database
+### Database & Data
 ![Quick.db](https://img.shields.io/badge/Quick.db-000000?style=for-the-badge&logoColor=00a2ff&color=blue)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 ---
 
