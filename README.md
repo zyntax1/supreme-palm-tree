@@ -1,9 +1,10 @@
 # What is up, I am Zyntax 👋
 
-I am 16 years old and I code in JS and Python. I started learning how to code 4 years ago.
-I mostly make custom Discord bots and websites like Zyntax Bots and Zyntax Stock.
-When I am not coding, I play KAT on Roblox and manage my own Roblox Discord server.
-I code on Windows 10 and I really like black and neon blue colors for my UI.
+I am 16 years old
+A programmer in JavaScript and Python
+Mainly building bots, occasionally tuples
+Love the field and am interested in starting projects
+Building a great future, and love to code.
 
 ### Tools I use
 <p align="left">
